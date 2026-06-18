@@ -1,0 +1,4 @@
+The Node.js runtime executes JavaScript using the V8 engine, relying heavily on libuv to handle asynchronous I/O operations via an internal thread pool.
+ By orchestrating streams with strict backpressure rules, an application can prevent buffer congestion and maintain a completely flat memory footprint.
+Offloading intensive data manipulation to a dedicated Worker Thread via SharedArrayBuffer allows parallel execution without data cloning, ensuring that 
+the main Event Loop remains fluid, unblocked, and capable of processing concurrent network traffic instantly.
